@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">Москва. Городской силуэт в годы войны</title><desc id="d">Авторская стилизованная иллюстрация московского городского силуэта. Не архивная фотография.</desc>
+<defs><pattern id="grain" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="5" cy="7" r="1" fill="#f1eee7" opacity=".14"/><circle cx="25" cy="22" r=".8" fill="#f1eee7" opacity=".11"/><path d="M0 32L34 30" stroke="#f1eee7" stroke-width=".5" opacity=".06"/></pattern></defs>
+<rect width="1600" height="900" fill="#292a28"/><path d="M0 180Q260 110 500 170T980 150T1600 165V0H0Z" fill="#444540"/><path d="M0 360Q300 305 570 350T1120 335T1600 360V900H0Z" fill="#353733"/>
+<g fill="#77766e" opacity=".35"><path d="M0 435h150v-80h70v80h90v-125h55v125h95v-70h70v70h80v-155h65v155h95v-90h80v90h80v-120h65v120h100v-80h55v80h95v-140h70v140h90v-65h60v65h70v465H0Z"/></g>
+<g fill="#1f211f"><path d="M0 510h160v-82h52v82h90V380h75v130h84V430h52v80h112V350h62v160h105V415h66v95h100V370h55v140h112V425h62v85h105v-70h72v70h88v390H0Z"/></g>
+<g fill="#b7ad9c" opacity=".7"><path d="M620 510V355l40-38 40 38v155Z"/><path d="M648 318V245l12-22 12 22v73Z"/><path d="M900 510V335l45-40 45 40v175Z"/><path d="M932 295V205l13-24 13 24v90Z"/></g>
+<g fill="#a58f7c"><path d="M710 510V425h105v85Z"/><path d="M730 425v-40h64v40Z"/><path d="M740 385v-18h44v18Z"/><path d="M1030 510V400h100v110Z"/><path d="M1050 400v-40h60v40Z"/></g>
+<g fill="#c4b8a5" opacity=".85"><path d="M770 515v-90h-22v-25l22-22 22 22v25h-22"/><path d="M1080 515v-95h-20v-24l20-20 20 20v24h-20"/></g>
+<path d="M0 650Q300 610 550 650T1050 635T1600 650V900H0Z" fill="#1d201e"/><path d="M0 735Q370 700 790 750T1600 720" fill="none" stroke="#b8aa96" stroke-width="3" opacity=".28"/>
+<g fill="#c6b8a2" opacity=".68"><rect x="90" y="560" width="7" height="54"/><rect x="125" y="550" width="7" height="64"/><rect x="154" y="565" width="7" height="49"/><rect x="1360" y="550" width="7" height="65"/><rect x="1390" y="560" width="7" height="55"/><rect x="1420" y="545" width="7" height="70"/></g>
+<g stroke="#e1d5c4" stroke-width="2" opacity=".18"><path d="M40 710h1520M40 760h1520M40 810h1520"/></g>
+<rect width="1600" height="900" fill="url(#grain)"/><text x="80" y="100" fill="#d5c8b7" font-family="Georgia,serif" font-size="24" letter-spacing="7">МОСКВА · 1941—1942</text><text x="1510" y="850" text-anchor="end" fill="#d5c8b7" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">АВТОРСКАЯ ИЛЛЮСТРАЦИЯ</text>
+</svg>

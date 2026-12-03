@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" role="img" aria-labelledby="title desc">
+<title id="title">Схематическая карта направлений битвы за Москву</title>
+<desc id="desc">Стилизованная карта с Москвой в центре, основными населёнными пунктами и условными направлениями наступления и контрнаступления.</desc>
+<defs>
+  <pattern id="paperGrid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#bdb5a8" stroke-width=".8" opacity=".35"/></pattern>
+  <marker id="redArrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#873b36"/></marker>
+  <marker id="blueArrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#556e7a"/></marker>
+  <filter id="soft"><feGaussianBlur stdDeviation="1.5"/></filter>
+</defs>
+<rect width="1100" height="700" fill="#e6dfd2"/>
+<rect width="1100" height="700" fill="url(#paperGrid)"/>
+<path d="M-30 170C120 70 245 105 350 150S535 225 670 170 930 70 1150 145M-50 260C115 185 205 210 340 255S530 315 675 260 945 175 1140 260M-50 465C110 380 265 400 380 455S555 520 720 445 955 380 1140 450M-50 580C125 500 245 525 385 570S590 625 755 560 960 505 1150 570" fill="none" stroke="#c2b9aa" stroke-width="3" opacity=".65"/>
+<path d="M70 340C210 330 300 290 430 305S630 370 760 340 930 300 1050 325" fill="none" stroke="#9caeb0" stroke-width="7" opacity=".5"/>
+<path d="M120 45C180 165 205 255 280 350S385 520 420 660M840 20C800 170 835 260 790 390S755 570 820 680" fill="none" stroke="#9caeb0" stroke-width="4" opacity=".42"/>
+<g fill="none" stroke="#a9a092" stroke-width="2" opacity=".65"><path d="M90 90C240 40 310 90 365 165S515 220 600 185 805 95 990 130"/><path d="M50 520C210 460 310 490 420 555S660 625 815 555 980 505 1080 535"/><path d="M210 20C280 140 270 250 360 330S460 500 500 670"/><path d="M720 25C680 155 730 260 690 360S650 520 710 670"/></g>
+<g stroke="#873b36" stroke-width="7" fill="none" stroke-linecap="round" opacity=".88" marker-end="url(#redArrow)">
+  <path d="M130 290C250 265 360 280 610 335"/>
+  <path d="M525 95C575 150 620 215 675 305"/>
+  <path d="M355 560C455 505 555 435 665 370"/>
+</g>
+<g stroke="#556e7a" stroke-width="7" fill="none" stroke-linecap="round" opacity=".92" marker-end="url(#blueArrow)">
+  <path d="M685 315C630 270 600 220 570 155"/>
+  <path d="M650 360C550 375 455 380 330 410"/>
+  <path d="M680 390C705 450 770 495 845 535"/>
+</g>
+<path d="M455 230C535 245 620 245 760 255" fill="none" stroke="#4f5b50" stroke-width="5" stroke-dasharray="12 10" opacity=".85"/>
+<g fill="#f1eee7" stroke="#873b36" stroke-width="4">
+  <circle cx="180" cy="285" r="9"/><circle cx="380" cy="290" r="9"/><circle cx="510" cy="235" r="8"/><circle cx="590" cy="285" r="8"/><circle cx="705" cy="180" r="8"/><circle cx="810" cy="125" r="8"/><circle cx="470" cy="515" r="8"/><circle cx="780" cy="515" r="8"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#36332e" font-size="23" font-weight="600" paint-order="stroke" stroke="#e6dfd2" stroke-width="7" stroke-linejoin="round">
+  <text x="115" y="260">Вязьма</text><text x="322" y="270">Можайск</text><text x="470" y="220">Волоколамск</text><text x="585" y="270">Истра</text><text x="715" y="165">Клин</text><text x="825" y="108">Калинин</text><text x="420" y="550">Калуга</text><text x="790" y="550">Тула</text>
+</g>
+<g transform="translate(670 345)">
+  <circle r="35" fill="#252525" opacity=".10" filter="url(#soft)"/>
+  <circle r="22" fill="#252525" stroke="#f1eee7" stroke-width="5"/>
+  <circle r="8" fill="#d9b8a7"/>
+  <text x="35" y="9" font-family="Georgia,serif" font-size="38" font-weight="700" fill="#252525" stroke="#e6dfd2" stroke-width="8" paint-order="stroke">МОСКВА</text>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="2" fill="#6e675d">
+  <text x="42" y="54">ЗАПАДНОЕ НАПРАВЛЕНИЕ</text><text x="840" y="650">СХЕМА КАМПАНИИ · 1941—1942</text>
+</g>
+<g transform="translate(42 620)"><path d="M0 0H44" stroke="#873b36" stroke-width="6"/><text x="56" y="6" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#5d574f">НАСТУПЛЕНИЕ</text><path d="M230 0H274" stroke="#556e7a" stroke-width="6"/><text x="286" y="6" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#5d574f">КОНТРНАСТУПЛЕНИЕ</text></g>
+</svg>

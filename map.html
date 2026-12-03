@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#242424"><meta name="description" content="Интерактивная схема этапов битвы за Москву и справки о городах.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css"><title>Карта битвы — МОСКВА: 1941</title></head>
+<body data-page="map">
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html">МОСКВА: 1941</a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Открыть меню"><span></span><span></span><span></span></button><nav class="site-nav" id="main-navigation" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="history.html">Хронология</a><a href="map.html" aria-current="page">Карта битвы</a><a href="heroes.html">Герои</a><a href="defense.html">Оборона Москвы</a><a href="rear.html">Москва в тылу</a><a href="media.html">Медиатека</a><a href="sources.html">Источники</a></nav></div></header>
+<main>
+<section class="page-hero page-hero-plain container"><span class="eyebrow">География битвы · 1941—1942</span><h1>Карта битвы за Москву</h1><p class="hero-subtitle">Выберите этап кампании: схема направлений и справки о городах обновятся вместе с ним.</p></section>
+<section class="section paper-section"><div class="container">
+<div class="map-controls-head"><div><span class="eyebrow">Четыре периода</span><h2>Как менялась обстановка</h2></div><p>Выберите период, затем нажмите на город на схеме. Карта и историческая справка будут соответствовать одному этапу.</p></div>
+<div class="stage-buttons map-stage-buttons" role="group" aria-label="Этап битвы">
+<button class="stage-button is-active" type="button" data-stage="typhoon" aria-pressed="true">Операция «Тайфун»</button>
+<button class="stage-button" type="button" data-stage="defense" aria-pressed="false">Оборона Москвы</button>
+<button class="stage-button" type="button" data-stage="counter" aria-pressed="false">Контрнаступление</button>
+<button class="stage-button" type="button" data-stage="1942" aria-pressed="false">Наступление 1942 года</button>
+</div>
+<div class="map-stage-intro"><span class="eyebrow" id="map-stage-period">30 сентября — октябрь 1941</span><h3 id="map-stage-title">Операция «Тайфун»</h3><p id="map-stage-text">Осенью 1941 года германское наступление развернулось на московском направлении. На схеме обозначены только общие направления кампании.</p></div>
+<div class="map-layout">
+<div class="map-canvas map-canvas-modern">
+<svg id="battle-map" viewBox="0 0 960 650" role="img" aria-labelledby="map-svg-title map-svg-desc">
+<title id="map-svg-title">Схема городов и общих направлений Московской битвы</title><desc id="map-svg-desc">Условная обзорная схема с городами и изменяющимися стрелками для четырёх этапов битвы.</desc>
+<defs>
+  <pattern id="map-grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#d7d0c4" stroke-width="1" opacity=".55"/></pattern>
+  <marker id="arrow-red" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#9a4a40"/></marker>
+  <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#476a78"/></marker>
+  <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1f1d1a" flood-opacity=".16"/></filter>
+</defs>
+<rect width="960" height="650" rx="18" fill="#eee9df"/><rect width="960" height="650" rx="18" fill="url(#map-grid)"/>
+<path d="M0 125C170 70 245 165 390 120S690 45 960 100M0 535C190 475 290 585 470 530S760 515 960 570" fill="none" stroke="#b9c9c6" stroke-width="18" opacity=".28"/>
+<path d="M100 40C190 180 215 295 305 620M860 10C765 160 790 390 690 640" fill="none" stroke="#c6d2cf" stroke-width="3" stroke-dasharray="7 12"/>
+<path d="M80 320C250 260 360 295 500 320S760 370 895 330" fill="none" stroke="#d0c7b9" stroke-width="4" stroke-dasharray="2 10"/>
+<path d="M90 90L870 560M130 560L840 75" fill="none" stroke="#d9d2c7" stroke-width="1" opacity=".6"/>
+<text x="44" y="46" class="map-region-label">ЗАПАД</text><text x="820" y="46" class="map-region-label">ВОСТОК</text>
+<text x="62" y="610" class="map-region-label">ЮЖНОЕ НАПРАВЛЕНИЕ</text><text x="650" y="610" class="map-region-label">СЕВЕРО-ВОСТОК</text>
+<g id="counter-context-layer" class="map-context-counter" aria-label="Последующее советское контрнаступление, показанное для общего контекста">
+ <path class="map-context-arrow" d="M490 302C400 255 320 222 215 200" marker-end="url(#arrow-blue)"/>
+ <path class="map-context-arrow" d="M490 350C390 410 315 460 215 505" marker-end="url(#arrow-blue)"/>
+ <path class="map-context-arrow" d="M520 285C535 215 540 160 530 105" marker-end="url(#arrow-blue)"/>
+ <path class="map-context-arrow" d="M560 355C650 390 720 423 795 470" marker-end="url(#arrow-blue)"/>
+ <text x="605" y="565" class="map-context-label">ПОСЛЕДУЮЩЕЕ КОНТРНАСТУПЛЕНИЕ · ДЕКАБРЬ 1941</text>
+</g>
+<g class="map-layer" data-stage-layer="typhoon">
+ <path class="map-arrow map-arrow-red" d="M110 245C235 250 340 275 470 314" marker-end="url(#arrow-red)"/>
+ <path class="map-arrow map-arrow-red" d="M170 500C280 435 365 372 470 337" marker-end="url(#arrow-red)"/>
+ <path class="map-arrow map-arrow-red" d="M540 72C560 155 540 225 515 290" marker-end="url(#arrow-red)"/>
+ <text x="110" y="205" class="map-arrow-label map-arrow-label-red">НАСТУПЛЕНИЕ ОСЕНЬЮ 1941 Г.</text>
+</g>
+<g class="map-layer" data-stage-layer="defense" hidden>
+ <path class="map-defence-arc" d="M260 170C330 130 430 140 535 180S705 250 740 335"/>
+ <path class="map-defence-arc" d="M205 245C300 205 385 215 470 260S615 345 700 430"/>
+ <path class="map-arrow map-arrow-red" d="M170 245C275 260 355 286 453 313" marker-end="url(#arrow-red)"/>
+ <path class="map-arrow map-arrow-red" d="M250 485C330 425 395 380 465 344" marker-end="url(#arrow-red)"/>
+ <text x="280" y="126" class="map-arrow-label">ОБОРОНИТЕЛЬНЫЕ РУБЕЖИ</text>
+</g>
+<g class="map-layer" data-stage-layer="counter" hidden>
+ <path class="map-arrow map-arrow-blue" d="M490 302C400 255 320 222 215 200" marker-end="url(#arrow-blue)"/>
+ <path class="map-arrow map-arrow-blue" d="M490 350C390 410 315 460 215 505" marker-end="url(#arrow-blue)"/>
+ <path class="map-arrow map-arrow-blue" d="M520 285C535 215 540 160 530 105" marker-end="url(#arrow-blue)"/>
+ <path class="map-arrow map-arrow-blue" d="M560 355C650 390 720 423 795 470" marker-end="url(#arrow-blue)"/>
+ <text x="620" y="520" class="map-arrow-label map-arrow-label-blue">КОНТРНАСТУПЛЕНИЕ</text>
+</g>
+<g class="map-layer" data-stage-layer="1942" hidden>
+ <path class="map-arrow map-arrow-blue" d="M490 300C390 245 290 190 165 160" marker-end="url(#arrow-blue)"/>
+ <path class="map-arrow map-arrow-blue" d="M500 350C395 440 310 505 200 550" marker-end="url(#arrow-blue)"/>
+ <path class="map-arrow map-arrow-blue" d="M550 310C650 270 740 230 825 190" marker-end="url(#arrow-blue)"/>
+ <text x="150" y="125" class="map-arrow-label map-arrow-label-blue">ОБЩЕЕ НАСТУПЛЕНИЕ 1942 Г.</text>
+</g>
+<g class="city-point" data-city="kalinin" tabindex="0" role="button" aria-label="Калинин (Тверь)"><circle cx="540" cy="80" r="10"/><text x="558" y="76">Калинин</text></g>
+<g class="city-point" data-city="klin" tabindex="0" role="button" aria-label="Клин"><circle cx="625" cy="180" r="9"/><text x="643" y="177">Клин</text></g>
+<g class="city-point" data-city="volokolamsk" tabindex="0" role="button" aria-label="Волоколамск"><circle cx="305" cy="235" r="9"/><text x="185" y="222">Волоколамск</text></g>
+<g class="city-point" data-city="istra" tabindex="0" role="button" aria-label="Истра"><circle cx="405" cy="260" r="9"/><text x="368" y="238">Истра</text></g>
+<g class="city-point is-selected" data-city="moscow" tabindex="0" role="button" aria-label="Москва"><circle class="moscow-dot" cx="500" cy="325" r="15"/><text x="526" y="331" class="moscow-label">МОСКВА</text></g>
+<g class="city-point" data-city="mozhaisk" tabindex="0" role="button" aria-label="Можайск"><circle cx="265" cy="340" r="9"/><text x="180" y="362">Можайск</text></g>
+<g class="city-point" data-city="vyazma" tabindex="0" role="button" aria-label="Вязьма"><circle cx="105" cy="335" r="9"/><text x="68" y="312">Вязьма</text></g>
+<g class="city-point" data-city="naro" tabindex="0" role="button" aria-label="Наро-Фоминск"><circle cx="430" cy="430" r="9"/><text x="448" y="451">Наро-Фоминск</text></g>
+<g class="city-point" data-city="kaluga" tabindex="0" role="button" aria-label="Калуга"><circle cx="300" cy="540" r="9"/><text x="252" y="570">Калуга</text></g>
+<g class="city-point" data-city="tula" tabindex="0" role="button" aria-label="Тула"><circle cx="680" cy="520" r="9"/><text x="696" y="526">Тула</text></g>
+<g class="city-point" data-city="serpukhov" tabindex="0" role="button" aria-label="Серпухов"><circle cx="545" cy="455" r="9"/><text x="561" y="477">Серпухов</text></g>
+<text x="28" y="635" class="map-footnote">Обзорная схема. Стрелки показывают общие направления кампании.</text>
+</svg>
+<div class="map-legend"><span><i class="legend-red"></i> Германское наступление</span><span><i class="legend-blue"></i> Советское контрнаступление</span><span><i class="legend-dot"></i> Города</span><span><i class="legend-arc"></i> Оборонительный рубеж</span></div>
+<p class="map-context-note" id="map-context-note">Синие пунктирные стрелки приведены как контекст последующей фазы кампании — советского контрнаступления в декабре 1941 года. Они не относятся к выбранному раннему этапу.</p>
+</div>
+<aside class="map-info map-info-modern" aria-live="polite"><span class="eyebrow" id="map-city-period">Осень 1941 — весна 1942</span><h3 id="map-info-title">Москва</h3><p id="map-info-text">Москва стала центром обороны и местом, откуда в декабре 1941 года началось советское контрнаступление.</p><div class="map-info-divider"></div><span class="eyebrow">В контексте выбранного этапа</span><p id="map-stage-city-context">Город был главным стратегическим объектом германского наступления и центром советской обороны.</p><p class="map-info-source"><a id="map-info-source-link" href="https://www.prlib.ru/history/2002744" target="_blank" rel="noopener">Исторический источник ↗</a></p></aside>
+</div>
+</div></section>
+<section class="section"><div class="container"><span class="eyebrow">О карте</span><h2>Направления кампании и города</h2><p class="lead">Интерактивная обзорная схема сопоставляет четыре этапа Московской битвы. При выборе периода обновляются линии направлений и исторические справки о городах. Схема является обзорной иллюстрацией кампании, а не копией оперативной карты. Исторический документ — карта-схема расположения войск от 24 ноября 1941 года — доступен по ссылке ниже.</p><div class="source-grid"><a class="source-card" href="https://www.prlib.ru/history/619587" target="_blank" rel="noopener"><strong>Начало битвы</strong><span>Даты начала Московской стратегической оборонительной операции ↗</span></a><a class="source-card" href="https://www.prlib.ru/history/2002744" target="_blank" rel="noopener"><strong>Контрнаступление</strong><span>Ход битвы и переход Красной армии в наступление ↗</span></a><a class="source-card" href="https://www.prlib.ru/history/619184" target="_blank" rel="noopener"><strong>Завершение битвы</strong><span>Наступательные операции зимы и весны 1942 года ↗</span></a><a class="source-card" href="https://www.prlib.ru/item/1863901" target="_blank" rel="noopener"><strong>Архивная карта обороны Москвы</strong><span>Подлинная карта-схема расположения войск на 24 ноября 1941 года ↗</span></a></div></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-inner">
+<div><a class="brand brand-light" href="index.html">МОСКВА: 1941</a>
+<p>Цифровой исторический проект о битве за Москву 1941–1942 годов.</p>
+<div class="footer-project-meta"><strong>Участники проекта:</strong> Демидов И. · Лозанов Е. · Шевчук Н. — 2ИСИП-225<br>
+<strong>Образовательная организация:</strong> Финансовый университет при Правительстве Российской Федерации, колледж информатики и программирования.</div></div>
+<div><p>Исторические сведения сопровождаются ссылками на государственные архивы, музеи и научно-справочные ресурсы.</p>
+<p class="footer-small"><a href="sources.html">Источники проекта</a> · <a href="PHOTO_CREDITS.md">Атрибуция фотографий</a></p></div>
+</div></footer>
+<script src="js/main.js" defer></script><script src="js/map.js" defer></script></body></html>
