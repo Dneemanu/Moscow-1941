@@ -212,3 +212,8 @@ def get_media(request: Request):
         "count": len(items),
         "items": items,
     }
+
+@app.on_event("startup")
+def startup():
+    from app.database import init_db
+    init_db()
